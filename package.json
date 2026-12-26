@@ -1,0 +1,13 @@
+{
+  "name": "aimem",
+  "version": "0.3.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
